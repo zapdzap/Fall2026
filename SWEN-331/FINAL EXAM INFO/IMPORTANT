@@ -12,3 +12,71 @@ UDP: Lossy
     - source pelts destination with packets
     - destination does its best to process as fast as possible
     - example usages: DNS, video streaming, voice chat.
+
+
+REVIEW FIRST LECTURES LIKE PRINCIPLES
+REVIEW ALL VULNERABILITIES -> what languages are vulnerable to each one
+What type of exploit is used to make that vulnerability manifest
+
+fuzzer architecture, input handling, ipc
+
+
+FINAL REVIEW
+============
+
+CONCEPTS
+    -Security is not a feature
+    SDLC = software development lifer cycle
+    -Security is a mindset for developing software not a feature.
+    -CIA (Things you wanna Protect) Confidentiality, Integrity, Availability
+    -STRIDE (VIOLATIONS) Spoofing, Tamperugin Repudiation, Information Disclosure, Denial of Service, Elevation of Prvilege
+    - Three concepts, Vulnerability, Exploit, Threat
+    -Principles: Security by obscurity, least privledge, defense in depth, fail securely, Journey over destination, security by default, KISS (keep it simple stupid)
+
+REQ ANALYSIS & PLANNING
+    - Abuse/Misuse Cases
+    - Risk assessment
+    - Threat Model
+    - some architecture
+
+Design
+    - Distrustful decompisition.
+    - IPC
+
+VOTDs
+    - LANGUAGE specifics
+    - Exploits
+    -Mitigations techniques
+
+I/O HANDLING
+    -Capture Groups
+    -KNOW REGEX ^~$
+    -Unicode
+    -bidi (bidirectional text)
+    -Block/Allow lists
+
+Testing
+    -Penetration Testing (Pen Testing)
+        -Tactics***** NEED TO KNOW, 12 or so, memorize know what they do.
+        -Techniques
+    -Exploration Testing (Basically the fuzzer project)
+    -sec-focused testing
+
+Deploy
+    -Networking
+        -TCP/IP
+        -UDP
+        -ADMIN FIREWALLS
+        - NO HARDCODED SECRETS, PUT THEM IN .ENV OR SECURITY MANAGER
+    -Understanding System Defaults
+        -databases, packages
+    -File Permissions
+    -Cryptography
+        -Symmetric (private) /Asymmetric (public) Key
+        -Private keys
+        - How keys are distributed
+    -Maintanence
+        - Release Managements
+        -Regression
+        -Incident Response
+        -Cvss
